@@ -8,19 +8,19 @@
 Файлы
 - ModelWObjsV1_6_ClassA.ipynb
 - ModelWObjsV1_6_ClassB.ipynb
-- ModelWObjsV1_6_ClassC.ipynb
-содержат обучение моделей (Catboost, линейная) для отдельных классов. 
+- ModelWObjsV1_6_ClassC.ipynbM<br>
+содержат обучение моделей (Catboost, линейная) для отдельных классов.<br>
 Из этих моделей всегда удалялся признак класса офиса, в остальном - набор признаков совпадает
 
 Файлы
 - MakeShapEstimationGeneral.ipynb
 - MakeShapEstimationClassA.ipynb
 - MakeShapEstimationClassB.ipynb
-- MakeShapEstimationClassC.ipynb
+- MakeShapEstimationClassC.ipynb<br>
 содержат построение SHAP value и соответствующих графиков для модели Catboost.
 
 Файл
-- SpatialModelsV1_2_adj.ipynb
+- SpatialModelsV1_2_adj.ipynb<br>
 Содержит построение SAR/SEM моделей и оценку устойчивости
 
 Файл с собранным датасетом можно найти по ссылке
